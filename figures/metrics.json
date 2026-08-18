@@ -1,0 +1,19 @@
+{
+  "profile_rmse_vs_analytic": {
+    "finite_volume": 0.0006019187774577189,
+    "pinn": 5.227709513536424e-05
+  },
+  "surrogate": {
+    "r2": 0.9998910427093506,
+    "y_mean": 0.3821220099925995,
+    "y_std": 0.32295262813568115,
+    "n_train": 2000,
+    "n_val": 500
+  },
+  "speed_benchmark": {
+    "n_query": 2000,
+    "fv_seconds": 0.2925683260000369,
+    "surrogate_seconds": 0.0007981979999840405,
+    "speedup": 366.5360299147412
+  }
+}
